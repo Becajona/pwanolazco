@@ -1,0 +1,197 @@
+/*
+ * Estilos para la PWA de manejo de la información (tablas, gráficas y organización de datos).
+ * Define una apariencia limpia y responsiva con componentes reutilizables para
+ * presentar conceptos, actividades interactivas y evaluaciones.
+ */
+
+:root {
+  --color-primary: #1976d2;
+  --color-primary-dark: #1565c0;
+  --color-secondary: #ef6c00;
+  --color-bg: #f5f5f5;
+  --color-surface: #ffffff;
+  --color-text: #212121;
+  --color-text-secondary: #555;
+  --color-danger: #d32f2f;
+  --color-success: #388e3c;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  height: 100%;
+}
+
+header {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+header p {
+  margin: 0.25rem 0 0;
+  font-size: 1rem;
+  font-style: italic;
+}
+
+main {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Concepto */
+.concept-card {
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.concept-card h2 {
+  margin-top: 0;
+  color: var(--color-primary-dark);
+  font-size: 1.4rem;
+}
+
+.concept-card p {
+  line-height: 1.5;
+}
+
+.footnotes {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  margin-top: 1rem;
+}
+
+.footnotes ol {
+  padding-left: 1.25rem;
+}
+
+.footnotes li {
+  margin-bottom: 0.25rem;
+}
+
+/* Interactivo */
+.interactive-section {
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.interactive-section h3 {
+  margin-top: 0;
+  color: var(--color-primary-dark);
+  font-size: 1.3rem;
+}
+
+.dataset {
+  background-color: #e8f0fe;
+  border-left: 4px solid var(--color-primary);
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  font-family: monospace;
+  overflow-x: auto;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+button.action {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  background-color: var(--color-primary);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button.action:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.feedback {
+  margin-top: 0.75rem;
+  font-weight: bold;
+}
+
+.feedback.correct {
+  color: var(--color-success);
+}
+
+.feedback.incorrect {
+  color: var(--color-danger);
+}
+
+/* Evaluación */
+.evaluation-section {
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.evaluation-section h3 {
+  margin-top: 0;
+  color: var(--color-primary-dark);
+  font-size: 1.3rem;
+}
+
+.question {
+  margin-bottom: 1rem;
+}
+
+.question p {
+  margin: 0 0 0.5rem;
+}
+
+.question .options label {
+  display: block;
+  margin-left: 0.5rem;
+}
+
+.evaluation-section button.submit {
+  margin-top: 1rem;
+}
+
+.results {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  .interactive-section, .evaluation-section, .concept-card {
+    padding: 2rem;
+  }
+  header h1 {
+    font-size: 2rem;
+  }
+  header p {
+    font-size: 1.1rem;
+  }
+}

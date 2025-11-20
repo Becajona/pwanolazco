@@ -1,0 +1,21 @@
+{
+  "name": "Lección PWA – Manejo de la Información",
+  "short_name": "Datos PWA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#1976d2",
+  "description": "Aplicación educativa interactiva para aprender a organizar, graficar e interpretar datos a través de tablas y gráficos.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

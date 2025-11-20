@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección interactiva – Manejo de la información</title>
+  <!-- Manifest para instalación -->
+  <link rel="manifest" href="manifest.json">
+  <!-- Color de la barra del navegador en móviles -->
+  <meta name="theme-color" content="#1976d2">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Manejo de la información</h1>
+    <p>Tablas, gráficos y organización de datos</p>
+  </header>
+  <main>
+    <!-- Sección de presentación del concepto -->
+    <section class="concept-card" id="concept-section">
+      <!-- El contenido se genera dinámicamente -->
+    </section>
+    <!-- Sección interactiva -->
+    <section class="interactive-section" id="interactive-section">
+      <!-- El contenido se genera dinámicamente -->
+    </section>
+    <!-- Sección de evaluación -->
+    <section class="evaluation-section" id="evaluation-section">
+      <!-- El contenido se genera dinámicamente -->
+    </section>
+  </main>
+  <script src="js/app.js" type="module"></script>
+  <!-- Registro del Service Worker -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+          .then(reg => console.log('Service Worker registrado con scope: ', reg.scope))
+          .catch(err => console.error('Error al registrar el Service Worker:', err));
+      });
+    }
+  </script>
+</body>
+</html>
